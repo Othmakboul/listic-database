@@ -34,7 +34,11 @@
           "url_listic": "https://www.univ-smb.fr/listic/presentation/membres/enseignants-chercheurs/abdourrahmane-atto/",
           "_unique_id": "57b7ddaa9ce526cca231dcfd600ebc6a",
           "category": "enseignants_chercheurs",
-          "last_updated": "2025-11-07T09:22:10.231652"
+          "last_updated": "2025-11-07T09:22:10.231652",
+          "projects": [
+            "MARGARITA",
+            "PHOENIX"
+          ]
         },
         {
           "name": "Alexandre BENOIT",
@@ -45,7 +49,37 @@
           "url_listic": "https://www.univ-smb.fr/listic/presentation/membres/enseignants-chercheurs/alexandre-benoit/",
           "_unique_id": "67d90eb4d9132061d76c9c6d1ec915bc",
           "category": "enseignants_chercheurs",
-          "last_updated": "2025-11-07T09:22:10.232496"
+          "last_updated": "2025-11-07T09:22:10.232496",
+          "projects": [
+            "IATOAURA",
+            "AFREU"
+          ],
+          "phd_students_current": [
+            {
+              "name": "François-Xavier Sikoumno",
+              "start_year": 2024,
+              "end_year": 2028,
+              "subject": "Decentralised federated deep learning, anomaly detection, multitemporal time series"
+            },
+            {
+              "name": "Lorenzo Lopez-Uroz",
+              "start_year": 2022,
+              "end_year": 2025,
+              "subject": "Deep learning, model inversion, physics inspired models"
+            },
+            {
+              "name": "Lynda Ferraguyg",
+              "start_year": 2022,
+              "end_year": 2025,
+              "subject": "Federated learning, bias detection and mitigation"
+            },
+            {
+              "name": "Michael Dell'Aiera",
+              "start_year": 2021,
+              "end_year": 2024,
+              "subject": "Semi supervised Deep neural networks for gamma rays analysis"
+            }
+          ]
         },
         {
           "name": "Éric BENOIT",
@@ -105,7 +139,14 @@
           "url_listic": "https://www.univ-smb.fr/listic/presentation/membres/enseignants-chercheurs/julien-boissiere/",
           "_unique_id": "82894d7fa34c98a67895794150fb4dcf",
           "category": "enseignants_chercheurs",
-          "last_updated": "2025-11-07T09:22:10.237452"
+          "last_updated": "2025-11-07T09:22:10.237452",
+          "phd_students_current": [
+            {
+              "name": "Ranya El Hadri",
+              "start_year": 2021,
+              "subject": "Méthodologie pour la reconstitution des ontologies de compétences"
+            }
+          ]
         },
         {
           "name": "Reda BOUKEZZOULA",
@@ -133,7 +174,24 @@
           "url_listic": "https://www.univ-smb.fr/listic/presentation/membres/enseignants-chercheurs/sorana-cimpan/",
           "_unique_id": "6e3ff3547f320630743658f5e848805b",
           "category": "enseignants_chercheurs",
-          "last_updated": "2025-11-07T09:22:10.239476"
+          "last_updated": "2025-11-07T09:22:10.239476",
+          "phd_students_current": [
+            {
+              "name": "Ranya El Hadri",
+              "start_year": 2021,
+              "subject": "Méthodologie pour la reconstitution des ontologies de compétences"
+            },
+            {
+              "name": "Francesco Floris",
+              "start_year": 2022,
+              "subject": "Digital learning solutions and personalized learning paths"
+            },
+            {
+              "name": "Romain Ferrer",
+              "start_year": 2024,
+              "subject": "Construction de parcours d'apprentissage flexibles"
+            }
+          ]
         },
         {
           "name": "Didier COQUIN",
@@ -147,7 +205,12 @@
           "url_listic": "https://www.univ-smb.fr/listic/presentation/membres/enseignants-chercheurs/didier-coquin/",
           "_unique_id": "d6b157edc5d1bbd4d68622a42d0c5bf7",
           "category": "enseignants_chercheurs",
-          "last_updated": "2025-11-07T09:22:10.240313"
+          "last_updated": "2025-11-07T09:22:10.240313",
+          "projects": [
+            "CIME",
+            "ReVeRies",
+            "REVES"
+          ]
         },
         {
           "name": "Vincent COUTURIER",
@@ -197,7 +260,10 @@
           "fax": "+33(0) 4 50 09 65 59",
           "_unique_id": "913b4f48f02d25e66ebc82cf4bd912cd",
           "category": "enseignants_chercheurs",
-          "last_updated": "2025-11-07T09:22:10.243923"
+          "last_updated": "2025-11-07T09:22:10.243923",
+          "projects": [
+            "MARGARITA"
+          ]
         },
         {
           "name": "Marc-Philippe HUGET",
@@ -234,7 +300,17 @@
           "url_listic": "https://www.univ-smb.fr/listic/presentation/membres/enseignants-chercheurs/christophe-lin-kwong-chon/",
           "_unique_id": "4224506c474a3606f8d676847726fa76",
           "category": "enseignants_chercheurs",
-          "last_updated": "2025-11-07T09:22:10.246838"
+          "last_updated": "2025-11-07T09:22:10.246838",
+          "projects": [
+            "C2R-IA"
+          ],
+          "phd_students_current": [
+            {
+              "name": "Sabrine Bouaziz",
+              "start_year": 2024,
+              "subject": "XAI (eXplainable AI) for rockfalls prevision"
+            }
+          ]
         },
         {
           "name": "Faiza LOUKIL",
@@ -256,7 +332,11 @@
           "url_listic": "https://www.univ-smb.fr/listic/pages-fr/nicolas-meger-2/",
           "_unique_id": "b17a9209c6e2ee337df57684f05ffaf3",
           "category": "enseignants_chercheurs",
-          "last_updated": "2025-11-07T09:22:10.248692"
+          "last_updated": "2025-11-07T09:22:10.248692",
+          "projects": [
+            "FOSTER",
+            "IATOAURA"
+          ]
         },
         {
           "name": "Yassine MHIRI",
@@ -288,7 +368,26 @@
           "url_listic": "https://www.univ-smb.fr/listic/pages-fr/sebastien-monnet-fr/",
           "_unique_id": "243634561512711c6e349866e9991a55",
           "category": "enseignants_chercheurs",
-          "last_updated": "2025-11-07T09:22:10.250910"
+          "last_updated": "2025-11-07T09:22:10.250910",
+          "projects": [
+            "RainbowFS",
+            "DEDICATED",
+            "AFREU"
+          ],
+          "phd_students_current": [
+            {
+              "name": "Andrew Mary Huet De Baroche",
+              "subject": "Vers une IA résiliente et soutenable"
+            },
+            {
+              "name": "Sylvain Lejamble",
+              "subject": "Knowledge representation for Wise Objects"
+            },
+            {
+              "name": "Asma Dhaouadi",
+              "subject": "Large-scale data warehousing"
+            }
+          ]
         },
         {
           "name": "Stéphane PERRIN",
@@ -322,7 +421,10 @@
           "url_listic": "https://www.univ-smb.fr/listic/en/presentation_listic/membres/enseignants-chercheurs/frederic-pourraz/",
           "_unique_id": "cb0fe0431518d5a7af1b7ab81ea511d6",
           "category": "enseignants_chercheurs",
-          "last_updated": "2025-11-07T09:22:10.253248"
+          "last_updated": "2025-11-07T09:22:10.253248",
+          "projects": [
+            "CIME"
+          ]
         },
         {
           "name": "Jean-Yves RAMEL",
@@ -348,7 +450,29 @@
           "url_listic": "https://www.univ-smb.fr/listic/en/presentation_listic/membres/enseignants-chercheurs/kave-salamatian/",
           "_unique_id": "d83c26b6534cc10bf3e697da027f6c3b",
           "category": "enseignants_chercheurs",
-          "last_updated": "2025-11-07T09:22:10.255093"
+          "last_updated": "2025-11-07T09:22:10.255093",
+          "phd_students_current": [
+            {
+              "name": "Karima Boutalbi",
+              "start_year": 2022,
+              "subject": "Clustering hiérarchique de tenseurs sur les données textuelles"
+            },
+            {
+              "name": "Ranya El Hadri",
+              "start_year": 2021,
+              "subject": "Méthodologie pour la reconstitution des ontologies de compétences"
+            },
+            {
+              "name": "Romain Ferrer",
+              "start_year": 2024,
+              "subject": "Construction de parcours d'apprentissage flexibles"
+            },
+            {
+              "name": "Paul Mathieu",
+              "start_year": 2023,
+              "subject": "Cartographie des Appropriations Territoriales par l'Investigation Numérique Augmentée"
+            }
+          ]
         },
         {
           "name": "David TÉLISSON",
@@ -358,7 +482,20 @@
           "url_listic": "https://www.univ-smb.fr/listic/en/presentation_listic/membres/enseignants-chercheurs/david-telisson/",
           "_unique_id": "0ed6fbb68993ed0801c13e8a4eea509a",
           "category": "enseignants_chercheurs",
-          "last_updated": "2025-11-07T09:22:10.256126"
+          "last_updated": "2025-11-07T09:22:10.256126",
+          "phd_students_current": [
+            {
+              "name": "Raphaël Hatté",
+              "start_year": 2025,
+              "subject": "Combinaison LLM et GNN pour la fusion de représentations multimodales"
+            },
+            {
+              "name": "Karima Boutalbi",
+              "start_year": 2022,
+              "end_year": 2025,
+              "subject": "Clustering de tenseurs pour les données textuelles"
+            }
+          ]
         },
         {
           "name": "Emmanuel TROUVÉ",
@@ -370,7 +507,22 @@
           "url_listic": "https://www.univ-smb.fr/listic/pages-fr/emmanuel-trouve-fr/",
           "_unique_id": "613aa4d47e6511181e52ad6d440474fb",
           "category": "enseignants_chercheurs",
-          "last_updated": "2025-11-07T09:22:10.257029"
+          "last_updated": "2025-11-07T09:22:10.257029",
+          "projects": [
+            "C2R-IA",
+            "AIACOPAHV",
+            "PHOENIX",
+            "VIP-Mont-Blanc",
+            "EFIDIR",
+            "GLARISKALP"
+          ],
+          "phd_students_current": [
+            {
+              "name": "Emma Molière",
+              "start_year": 2024,
+              "subject": "Rock fall detection using GB-SAR time series"
+            }
+          ]
         },
         {
           "name": "Lionel VALET",
@@ -405,7 +557,19 @@
           "url_listic": "https://www.univ-smb.fr/listic/en/presentation_listic/membres/enseignants-chercheurs/flavien-vernier/",
           "_unique_id": "44cf770da13cc8d4ba94d773a3e578ca",
           "category": "enseignants_chercheurs",
-          "last_updated": "2025-11-07T09:22:10.259404"
+          "last_updated": "2025-11-07T09:22:10.259404",
+          "projects": [
+            "AIACOPAHV",
+            "PHOENIX",
+            "EFIDIR"
+          ],
+          "phd_students_current": [
+            {
+              "name": "Fatema El-Husseini",
+              "start_year": 2023,
+              "subject": "Solutions ML efficaces et robustes pour l'industrie 4.0"
+            }
+          ]
         },
         {
           "name": "Yajing YAN",
@@ -416,7 +580,34 @@
           "url_listic": "https://www.univ-smb.fr/listic/en/presentation_listic/membres/enseignants-chercheurs/yajing-yan-fr/",
           "_unique_id": "bbf0cccbb23c4f868a1c965a03bb128b",
           "category": "enseignants_chercheurs",
-          "last_updated": "2025-11-07T09:22:10.260129"
+          "last_updated": "2025-11-07T09:22:10.260129",
+          "projects": [
+            "REPED-SARIX",
+            "MARGARITA",
+            "EFIDIR"
+          ],
+          "phd_students_current": [
+            {
+              "name": "Théo Delfolie",
+              "start_year": 2025,
+              "subject": "Pronostic de salissures des modules PV"
+            },
+            {
+              "name": "Grégoire Vest",
+              "start_year": 2025,
+              "subject": "Neural networks-based volcanic model inversion with SAR"
+            },
+            {
+              "name": "Matthieu Verlynde",
+              "start_year": 2024,
+              "subject": "Weakly supervised classification for remote sensing time series"
+            },
+            {
+              "name": "Léa Zuccali",
+              "start_year": 2022,
+              "subject": "Geodetic data assimilation for natural hazard management"
+            }
+          ]
         }
       ],
       "émérite": [

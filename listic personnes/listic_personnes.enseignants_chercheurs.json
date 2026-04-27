@@ -1462,7 +1462,11 @@
       "last_updated": "2025-11-07T10:41:36.260590",
       "publication_count": 77
     },
-    "last_dblp_update": "2025-11-07T10:41:36.796920"
+    "last_dblp_update": "2025-11-07T10:41:36.796920",
+    "projects": [
+      "MARGARITA",
+      "PHOENIX"
+    ]
   },
   {
     "_id": {
@@ -2867,7 +2871,90 @@
       ],
       "last_updated": "2025-11-07T10:38:05.058035"
     },
-    "last_hal_update": "2025-11-07T10:38:05.058484"
+    "last_hal_update": "2025-11-07T10:38:05.058484",
+    "projects": [
+      "IATOAURA",
+      "AFREU"
+    ],
+    "phd_students_current": [
+      {
+        "name": "François-Xavier Sikoumno",
+        "start_year": 2024,
+        "end_year": 2028,
+        "subject": "Decentralised federated deep learning, anomaly detection, multitemporal time series"
+      },
+      {
+        "name": "Lorenzo Lopez-Uroz",
+        "start_year": 2022,
+        "end_year": 2025,
+        "subject": "Deep learning, model inversion, physics inspired models"
+      },
+      {
+        "name": "Lynda Ferraguyg",
+        "start_year": 2022,
+        "end_year": 2025,
+        "subject": "Federated learning, bias detection and mitigation"
+      },
+      {
+        "name": "Michael Dell'Aiera",
+        "start_year": 2021,
+        "end_year": 2024,
+        "subject": "Semi supervised Deep neural networks for gamma rays analysis"
+      }
+    ],
+    "phd_students_past": [
+      {
+        "name": "Emna Amri",
+        "start_year": 2018,
+        "end_year": 2021
+      },
+      {
+        "name": "Mickael Jacquemont",
+        "start_year": 2017,
+        "end_year": 2020
+      },
+      {
+        "name": "Amina Ben Hamida",
+        "start_year": 2015,
+        "end_year": 2019
+      },
+      {
+        "name": "Rizlène Raoui",
+        "start_year": 2014,
+        "end_year": 2019
+      },
+      {
+        "name": "Nicolas Voiron",
+        "start_year": 2013,
+        "end_year": 2016
+      },
+      {
+        "name": "Sabin Tiberius Strat",
+        "start_year": 2010,
+        "end_year": 2013
+      }
+    ],
+    "phd_students_current_thesesfr": [
+      {
+        "name": "Francois-Xavier SIKOUMNO",
+        "start_date": "2024-01-01",
+        "subject": "Decentralised federated deep learning, anomaly detection, multitemporal time series",
+        "status": "active"
+      },
+      {
+        "name": "Lorenzo LOPEZ-UROZ",
+        "start_date": "2022-01-01",
+        "subject": "Deep learning, model inversion, physics inspired models",
+        "status": "active"
+      },
+      {
+        "name": "Lynda FERRAGUYG",
+        "start_date": "2022-01-01",
+        "subject": "Federated learning, bias detection and mitigation",
+        "status": "active"
+      }
+    ],
+    "phd_students_defended_thesesfr": []
   },
   {
     "_id": {
@@ -4550,7 +4637,16 @@
       "last_updated": "2025-11-07T10:41:40.528782",
       "publication_count": 2
     },
-    "last_dblp_update": "2025-11-07T10:41:40.561661"
+    "last_dblp_update": "2025-11-07T10:41:40.561661",
+    "phd_students_current_thesesfr": [
+      {
+        "name": "Emma MOLIERE",
+        "start_date": "2024-10-01",
+        "subject": "Detection et prediction de chutes de blocs a partir de series temporelles d'images GB-SAR",
+        "status": "active"
+      }
+    ],
+    "phd_students_defended_thesesfr": []
   },
   {
     "_id": {
@@ -5471,7 +5567,24 @@
       "last_updated": "2025-11-07T10:41:40.503155",
       "publication_count": 6
     },
-    "last_dblp_update": "2025-11-07T10:41:40.581809"
+    "last_dblp_update": "2025-11-07T10:41:40.581809",
+    "phd_students_current": [
+      {
+        "name": "Ranya El Hadri",
+        "start_year": 2021,
+        "subject": "Méthodologie pour la reconstitution des ontologies de compétences"
+      }
+    ],
+    "phd_students_past": [
+      {
+        "name": "Maxime Ogier",
+        "end_year": 2013
+      },
+      {
+        "name": "Jihène Tounsi",
+        "end_year": null
+      }
+    ]
   },
   {
     "_id": {
@@ -7497,7 +7610,67 @@
       ],
       "last_updated": "2025-11-07T10:38:14.670808"
     },
-    "last_hal_update": "2025-11-07T10:38:14.671185"
+    "last_hal_update": "2025-11-07T10:38:14.671185",
+    "phd_students_current": [
+      {
+        "name": "Ranya El Hadri",
+        "start_year": 2021,
+        "subject": "Méthodologie pour la reconstitution des ontologies de compétences"
+      },
+      {
+        "name": "Francesco Floris",
+        "start_year": 2022,
+        "subject": "Digital learning solutions and personalized learning paths"
+      },
+      {
+        "name": "Romain Ferrer",
+        "start_year": 2024,
+        "subject": "Construction de parcours d'apprentissage flexibles"
+      }
+    ],
+    "phd_students_past": [
+      {
+        "name": "Fabien Leymonerie",
+        "start_year": 2001,
+        "end_year": 2004
+      },
+      {
+        "name": "Olivier Ratcliffe",
+        "start_year": 2001,
+        "end_year": 2004
+      },
+      {
+        "name": "Jérôme Revillard",
+        "start_year": 2002,
+        "end_year": 2005
+      },
+      {
+        "name": "Azadeh Razavizadeh",
+        "start_year": 2006,
+        "end_year": 2010
+      }
+    ],
+    "phd_students_current_thesesfr": [
+      {
+        "name": "Ranya El hadri",
+        "start_date": "2021-11-01",
+        "subject": "Méthodologie outillée pour la reconstitution des ontologies de compétences et leur exploitation dans le contexte de l’accompagnement d’un individu vers l’emploi",
+        "status": "active"
+      },
+      {
+        "name": "Romain FERRER",
+        "start_date": "2024-03-01",
+        "subject": "Construction de parcours d’apprentissage flexibles et suivi des étudiants",
+        "status": "active"
+      },
+      {
+        "name": "Francesco FLORIS",
+        "start_date": "2022-07-14",
+        "subject": "Conception et developpement des solutions d'apprentissage en ligne basees sur les donnees educatives",
+        "status": "active"
+      }
+    ],
+    "phd_students_defended_thesesfr": []
   },
   {
     "_id": {
@@ -8897,7 +9070,39 @@
       "last_updated": "2025-11-07T10:41:43.024496",
       "publication_count": 62
     },
-    "last_dblp_update": "2025-11-07T10:41:43.451677"
+    "last_dblp_update": "2025-11-07T10:41:43.451677",
+    "projects": [
+      "CIME",
+      "ReVeRies",
+      "REVES"
+    ],
+    "phd_students_past": [
+      {
+        "name": "Fanny Pagnier",
+        "start_year": 2019,
+        "end_year": 2023
+      },
+      {
+        "name": "Kévin Jacq",
+        "start_year": 2016,
+        "end_year": 2019
+      },
+      {
+        "name": "Rihab Ben Ameur",
+        "start_year": 2015,
+        "end_year": 2018
+      },
+      {
+        "name": "Thanh Long Nguyen",
+        "start_year": 2014,
+        "end_year": 2017
+      },
+      {
+        "name": "Guillaume Cerutti",
+        "start_year": 2010,
+        "end_year": 2013
+      }
+    ]
   },
   {
     "_id": {
@@ -9248,7 +9453,16 @@
       ],
       "last_updated": "2025-11-07T10:38:16.980181"
     },
-    "last_hal_update": "2025-11-07T10:38:16.980474"
+    "last_hal_update": "2025-11-07T10:38:16.980474",
+    "phd_students_current_thesesfr": [
+      {
+        "name": "Ranya El hadri",
+        "start_date": "2021-11-01",
+        "subject": "Méthodologie outillée pour la reconstitution des ontologies de compétences et leur exploitation dans le contexte de l’accompagnement d’un individu vers l’emploi",
+        "status": "active"
+      }
+    ],
+    "phd_students_defended_thesesfr": []
   },
   {
     "_id": {
@@ -11433,7 +11647,19 @@
       "last_updated": "2025-11-07T10:41:47.888854",
       "publication_count": 107
     },
-    "last_dblp_update": "2025-11-07T10:41:48.619155"
+    "last_dblp_update": "2025-11-07T10:41:48.619155",
+    "projects": [
+      "MARGARITA"
+    ],
+    "phd_students_current_thesesfr": [],
+    "phd_students_defended_thesesfr": [
+      {
+        "name": "Douba JAFUNO",
+        "start_date": null,
+        "subject": "Interpretation automatique de donnees geophysiques par techniques d'apprentissage",
+        "status": "defended"
+      }
+    ]
   },
   {
     "_id": {
@@ -12318,7 +12544,34 @@
       "last_updated": "2025-11-07T10:41:49.626353",
       "publication_count": 4
     },
-    "last_dblp_update": "2025-11-07T10:41:49.696222"
+    "last_dblp_update": "2025-11-07T10:41:49.696222",
+    "projects": [
+      "C2R-IA"
+    ],
+    "phd_students_current": [
+      {
+        "name": "Sabrine Bouaziz",
+        "start_year": 2024,
+        "subject": "XAI (eXplainable AI) for rockfalls prevision"
+      }
+    ],
+    "phd_students_past": [
+      {
+        "name": "Idriss Sinapan",
+        "start_year": 2022,
+        "end_year": 2024,
+        "subject": "Optimisation de l'interface fluidique dans les systèmes de production d'hydrogène"
+      }
+    ],
+    "phd_students_current_thesesfr": [
+      {
+        "name": "Sabrine BOUAZIZ",
+        "start_date": "2024-08-04",
+        "subject": "XAI (eXplainable AI) for rockfalls  prevision.",
+        "status": "active"
+      }
+    ],
+    "phd_students_defended_thesesfr": []
   },
   {
     "_id": {
@@ -13710,7 +13963,11 @@
       "last_updated": "2025-11-07T10:41:50.743467",
       "publication_count": 29
     },
-    "last_dblp_update": "2025-11-07T10:41:50.951203"
+    "last_dblp_update": "2025-11-07T10:41:50.951203",
+    "projects": [
+      "FOSTER",
+      "IATOAURA"
+    ]
   },
   {
     "_id": {
@@ -14562,7 +14819,23 @@
       "last_updated": "2025-11-07T10:41:52.715104",
       "publication_count": 28
     },
-    "last_dblp_update": "2025-11-07T10:41:52.928726"
+    "last_dblp_update": "2025-11-07T10:41:52.928726",
+    "phd_students_current_thesesfr": [
+      {
+        "name": "Matthieu VERLYNDE",
+        "start_date": "2024-10-01",
+        "subject": "Classification faiblement supervisee et frugale pour les series temporelles d'images en teledetection",
+        "status": "active"
+      }
+    ],
+    "phd_students_defended_thesesfr": [
+      {
+        "name": "Douba JAFUNO",
+        "start_date": null,
+        "subject": "Interpretation automatique de donnees geophysiques par techniques d'apprentissage",
+        "status": "defended"
+      }
+    ]
   },
   {
     "_id": {
@@ -16051,7 +16324,37 @@
       "last_updated": "2025-11-07T10:41:53.473068",
       "publication_count": 54
     },
-    "last_dblp_update": "2025-11-07T10:41:53.869742"
+    "last_dblp_update": "2025-11-07T10:41:53.869742",
+    "projects": [
+      "RainbowFS",
+      "DEDICATED",
+      "AFREU"
+    ],
+    "phd_students_current": [
+      {
+        "name": "Andrew Mary Huet De Baroche",
+        "subject": "Vers une IA résiliente et soutenable"
+      },
+      {
+        "name": "Sylvain Lejamble",
+        "subject": "Knowledge representation for Wise Objects"
+      },
+      {
+        "name": "Asma Dhaouadi",
+        "subject": "Large-scale data warehousing"
+      }
+    ],
+    "phd_students_past": [
+      {
+        "name": "Abdelhafid Dahhani"
+      },
+      {
+        "name": "Etienne Mauffret"
+      },
+      {
+        "name": "Damien Carver"
+      }
+    ]
   },
   {
     "_id": {
@@ -17548,7 +17851,24 @@
       "last_updated": "2025-11-07T10:41:54.121836",
       "publication_count": 22
     },
-    "last_dblp_update": "2025-11-07T10:41:54.281482"
+    "last_dblp_update": "2025-11-07T10:41:54.281482",
+    "phd_students_past": [
+      {
+        "name": "Blandine Pichon",
+        "end_year": 2024,
+        "subject": "Modélisation du processus d'établissement d'un profil sensoriel"
+      },
+      {
+        "name": "Farah Abdel Khalek",
+        "end_year": 2024,
+        "subject": "Habitat connecté pour l'aide au maintien à domicile"
+      },
+      {
+        "name": "Cédric Deffo Sikounmo",
+        "end_year": 2019,
+        "subject": "Reconnaissance de situation par objet sensibles"
+      }
+    ]
   },
   {
     "_id": {
@@ -18515,7 +18835,18 @@
       "last_updated": "2025-11-07T10:41:55.874759",
       "publication_count": 19
     },
-    "last_dblp_update": "2025-11-07T10:41:56.009191"
+    "last_dblp_update": "2025-11-07T10:41:56.009191",
+    "projects": [
+      "CIME"
+    ],
+    "phd_students_past": [
+      {
+        "name": "Fanny Pagnier",
+        "start_year": 2019,
+        "end_year": 2023,
+        "subject": "Méthodes d'aide à la décision en terrain avalancheux"
+      }
+    ]
   },
   {
     "_id": {
@@ -20243,7 +20574,16 @@
       "last_updated": "2025-11-07T10:41:58.290423",
       "publication_count": 106
     },
-    "last_dblp_update": "2025-11-07T10:42:00.026165"
+    "last_dblp_update": "2025-11-07T10:42:00.026165",
+    "phd_students_current_thesesfr": [
+      {
+        "name": "Raphael HATTE",
+        "start_date": "2025-12-01",
+        "subject": "Combinaison LLM et GNN pour la fusion de representations multimodales : Application a l'extraction d'information dans les donnees semi-structures",
+        "status": "active"
+      }
+    ],
+    "phd_students_defended_thesesfr": []
   },
   {
     "_id": {
@@ -22050,7 +22390,29 @@
       "last_updated": "2025-11-07T10:42:00.562960",
       "publication_count": 126
     },
-    "last_dblp_update": "2025-11-07T10:42:02.745025"
+    "last_dblp_update": "2025-11-07T10:42:02.745025",
+    "phd_students_current": [
+      {
+        "name": "Karima Boutalbi",
+        "start_year": 2022,
+        "subject": "Clustering hiérarchique de tenseurs sur les données textuelles"
+      },
+      {
+        "name": "Ranya El Hadri",
+        "start_year": 2021,
+        "subject": "Méthodologie pour la reconstitution des ontologies de compétences"
+      },
+      {
+        "name": "Romain Ferrer",
+        "start_year": 2024,
+        "subject": "Construction de parcours d'apprentissage flexibles"
+      },
+      {
+        "name": "Paul Mathieu",
+        "start_year": 2023,
+        "subject": "Cartographie des Appropriations Territoriales par l'Investigation Numérique Augmentée"
+      }
+    ]
   },
   {
     "_id": {
@@ -22280,7 +22642,20 @@
       ],
       "last_updated": "2025-11-07T10:38:35.606641"
     },
-    "last_hal_update": "2025-11-07T10:38:35.606980"
+    "last_hal_update": "2025-11-07T10:38:35.606980",
+    "phd_students_current": [
+      {
+        "name": "Raphaël Hatté",
+        "start_year": 2025,
+        "subject": "Combinaison LLM et GNN pour la fusion de représentations multimodales"
+      },
+      {
+        "name": "Karima Boutalbi",
+        "start_year": 2022,
+        "end_year": 2025,
+        "subject": "Clustering de tenseurs pour les données textuelles"
+      }
+    ]
   },
   {
     "_id": {
@@ -24035,7 +24410,54 @@
       "last_updated": "2025-11-07T10:42:02.596395",
       "publication_count": 97
     },
-    "last_dblp_update": "2025-11-07T10:42:03.762972"
+    "last_dblp_update": "2025-11-07T10:42:03.762972",
+    "projects": [
+      "C2R-IA",
+      "AIACOPAHV",
+      "PHOENIX",
+      "VIP-Mont-Blanc",
+      "EFIDIR",
+      "GLARISKALP"
+    ],
+    "phd_students_current": [
+      {
+        "name": "Emma Molière",
+        "start_year": 2024,
+        "subject": "Rock fall detection using GB-SAR time series"
+      }
+    ],
+    "phd_students_past": [
+      {
+        "name": "Antoine Bralet",
+        "start_year": 2021,
+        "end_year": 2024
+      },
+      {
+        "name": "Matthieu Gallet",
+        "start_year": 2021,
+        "end_year": 2024
+      },
+      {
+        "name": "Suvrat Kaushik",
+        "start_year": 2019,
+        "end_year": 2023
+      },
+      {
+        "name": "Laurane Charrier",
+        "start_year": 2019,
+        "end_year": 2022
+      },
+      {
+        "name": "Guilhem Marsy",
+        "start_year": 2017,
+        "end_year": 2020
+      },
+      {
+        "name": "Yajing Yan",
+        "start_year": 2008,
+        "end_year": 2011
+      }
+    ]
   },
   {
     "_id": {
@@ -27267,7 +27689,46 @@
       "last_updated": "2025-11-07T10:42:06.061642",
       "publication_count": 37
     },
-    "last_dblp_update": "2025-11-07T10:42:06.325421"
+    "last_dblp_update": "2025-11-07T10:42:06.325421",
+    "projects": [
+      "AIACOPAHV",
+      "PHOENIX",
+      "EFIDIR"
+    ],
+    "phd_students_current": [
+      {
+        "name": "Fatema El-Husseini",
+        "start_year": 2023,
+        "subject": "Solutions ML efficaces et robustes pour l'industrie 4.0"
+      }
+    ],
+    "phd_students_current_thesesfr": [
+      {
+        "name": "Fatema EL-HUSSEINI",
+        "start_date": "2023-09-01",
+        "subject": "Solutions d’apprentissage automatique efficaces et robustes pour l’industrie 4.0",
+        "status": "active"
+      },
+      {
+        "name": "Romain FERRER",
+        "start_date": "2024-03-01",
+        "subject": "Construction de parcours d’apprentissage flexibles et suivi des étudiants",
+        "status": "active"
+      },
+      {
+        "name": "David ESALE YOKA",
+        "start_date": "2024-09-02",
+        "subject": "Optimisation des architectures de microservices pour le traitement Big Data par des techniques d'Intelligence Artificielle",
+        "status": "active"
+      },
+      {
+        "name": "Sylvain LEJAMBLE",
+        "start_date": null,
+        "subject": "Knowledge representation for Wise Objects",
+        "status": "active"
+      }
+    ],
+    "phd_students_defended_thesesfr": []
   },
   {
     "_id": {
@@ -28502,6 +28963,99 @@
       ],
       "last_updated": "2025-11-07T10:38:42.513981"
     },
-    "last_hal_update": "2025-11-07T10:38:42.514392"
+    "last_hal_update": "2025-11-07T10:38:42.514392",
+    "projects": [
+      "REPED-SARIX",
+      "MARGARITA",
+      "EFIDIR"
+    ],
+    "phd_students_current": [
+      {
+        "name": "Théo Delfolie",
+        "start_year": 2025,
+        "subject": "Pronostic de salissures des modules PV"
+      },
+      {
+        "name": "Grégoire Vest",
+        "start_year": 2025,
+        "subject": "Neural networks-based volcanic model inversion with SAR"
+      },
+      {
+        "name": "Matthieu Verlynde",
+        "start_year": 2024,
+        "subject": "Weakly supervised classification for remote sensing time series"
+      },
+      {
+        "name": "Léa Zuccali",
+        "start_year": 2022,
+        "subject": "Geodetic data assimilation for natural hazard management"
+      }
+    ],
+    "phd_students_past": [
+      {
+        "name": "Dana El Hajjar",
+        "start_year": 2022,
+        "end_year": 2025
+      },
+      {
+        "name": "Lorenzo Lopez-Uroz",
+        "start_year": 2022,
+        "end_year": 2025
+      },
+      {
+        "name": "Phan Viet-Hoa Vu",
+        "start_year": 2020,
+        "end_year": 2023
+      },
+      {
+        "name": "Suvrat Kaushik",
+        "start_year": 2019,
+        "end_year": 2023
+      },
+      {
+        "name": "Laurane Charrier",
+        "start_year": 2019,
+        "end_year": 2022
+      }
+    ],
+    "phd_students_current_thesesfr": [
+      {
+        "name": "Matthieu VERLYNDE",
+        "start_date": "2024-10-01",
+        "subject": "Classification faiblement supervisee et frugale pour les series temporelles d'images en teledetection",
+        "status": "active"
+      },
+      {
+        "name": "Lea ZUCCALI",
+        "start_date": "2022-10-01",
+        "subject": "Assimilation de donnees geodesiques pour une gestion en temps reel des risques naturels",
+        "status": "active"
+      },
+      {
+        "name": "Theo DELFOLIE",
+        "start_date": "2025-12-08",
+        "subject": "Pronostic de salissures des modules PV via la modelisation de l'environnement reel et la fusion de donnees",
+        "status": "active"
+      },
+      {
+        "name": "Gregoire VEST",
+        "start_date": "2025-10-01",
+        "subject": "Inversion de modele volcanique par reseau de neurone avec mesures de deplacement SAR",
+        "status": "active"
+      },
+      {
+        "name": "Jacques CHARROY",
+        "start_date": "2022-10-01",
+        "subject": "Evaluation des ressources et risques lies a la geothermie de moyenne enthalpie par des methodes geophysiques passives",
+        "status": "active"
+      },
+      {
+        "name": "Lorenzo LOPEZ-UROZ",
+        "start_date": "2022-01-01",
+        "subject": "Deep learning, model inversion, physics inspired models",
+        "status": "active"
+      }
+    ],
+    "phd_students_defended_thesesfr": []
   }
 ]
